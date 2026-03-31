@@ -2,6 +2,14 @@
 """
 SSH Brute-Force Script for CTF Labs
 Usage: python3 ssh_bruteforce.py -H <host> -u <user> -w <wordlist>
+
+pip install paramiko
+
+# Basic usage
+python3 ssh_bruteforce.py -H 10.10.10.5 -u admin -w /usr/share/wordlists/rockyou.txt
+
+# Custom port with small delay
+python3 ssh_bruteforce.py -H 10.10.10.5 -p 2222 -u root -w passwords.txt -d 0.5
 """
 
 import paramiko
